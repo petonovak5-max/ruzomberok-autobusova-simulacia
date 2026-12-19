@@ -1,0 +1,7 @@
+node_modules/
+build/
+.env
+.env.*
+# raw source extracts (re-downloadable with tools/fetch_overture.py and tools/build_data.py)
+raw/geo/
+raw/tiles/

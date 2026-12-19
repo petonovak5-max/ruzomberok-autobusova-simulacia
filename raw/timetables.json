@@ -1,0 +1,1154 @@
+{
+"401": {
+"Černová-Černová-štadión-ŽST-Hrboltová": {
+"url": "/rk/cestovny-poriadok/linka/401/%C4%8Cernov%C3%A1/smer-%C4%8Cernov%C3%A1-%C4%8Cernov%C3%A1-%C5%A1tadi%C3%B3n-%C5%BDST-Hrboltov%C3%A1/ca71bd7189718182837c847f87837f807c837f80717b71c171897f7b71b67189808383807b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Pri Váhu",
+1
+],
+[
+"Čutkovská cesta",
+3
+],
+[
+"Klačno",
+4
+],
+[
+"K Satelitom",
+10
+],
+[
+"Gymnázium",
+11
+],
+[
+"Galéria",
+12
+],
+[
+"Mestský úrad",
+15
+],
+[
+"Námestie A. Hlinku",
+16
+],
+[
+"Detský domov",
+null
+],
+[
+"Kalvária",
+null
+],
+[
+"Detský domov",
+null
+],
+[
+"Jelence",
+18
+],
+[
+"Ema Bohúňa",
+19
+],
+[
+"Karola Sidora",
+21
+],
+[
+"Sládkovičova",
+23
+],
+[
+"Šoltésovej",
+25
+],
+[
+"Tehelňa",
+27
+],
+[
+"Roveň",
+29
+],
+[
+"ZŠ Bystrická",
+30
+],
+[
+"Poľná",
+31
+],
+[
+"Vojenská nemocnica",
+33
+],
+[
+"Sihoť",
+34
+],
+[
+"Železničná stanica",
+38
+],
+[
+"Dončova",
+42
+],
+[
+"Scota Viatora",
+44
+],
+[
+"Katolícka univerzita",
+46
+],
+[
+"Hrabovská cesta",
+48
+],
+[
+"Klačno",
+50
+],
+[
+"Čutkovská dolina",
+51
+],
+[
+"Čutkovská cesta",
+51
+],
+[
+"Pri Váhu",
+53
+],
+[
+"ČOV Hrboltová",
+54
+],
+[
+"Pri Váhu",
+57
+]
+],
+"daytype": "Pracovné dni",
+"deps": [
+[
+301,
+"z"
+],
+[
+450,
+"C"
+],
+[
+601,
+"s"
+],
+[
+661,
+""
+],
+[
+781,
+"z"
+],
+[
+841,
+"z"
+],
+[
+871,
+""
+],
+[
+901,
+"z"
+],
+[
+931,
+""
+],
+[
+961,
+"s"
+],
+[
+1021,
+""
+],
+[
+1081,
+"s"
+],
+[
+1141,
+""
+],
+[
+1203,
+"s"
+],
+[
+1263,
+"z"
+],
+[
+1323,
+"s"
+]
+]
+}
+},
+"402": {
+"Baničné-Čutkovská-dolina-Černová": {
+"url": "/rk/cestovny-poriadok/linka/402/%C5%BDST-Hrboltov%C3%A1/smer-Bani%C4%8Dn%C3%A9-%C4%8Cutkovsk%C3%A1-dolina-%C4%8Cernov%C3%A1/ca71bd7189718182837c847f87837f817c837f81717b71c17189807b71b67189808384837b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"ČOV Hrboltová",
+1
+],
+[
+"Pri Váhu",
+2
+],
+[
+"Čutkovská cesta",
+7
+],
+[
+"Čutkovská dolina",
+8
+],
+[
+"Klačno",
+12
+],
+[
+"Hrabovská cesta",
+14
+],
+[
+"Katolícka univerzita",
+16
+],
+[
+"Scota Viatora",
+18
+],
+[
+"Dončova",
+20
+],
+[
+"Železničná stanica",
+25
+],
+[
+"Sihoť",
+29
+],
+[
+"Vojenská nemocnica",
+30
+],
+[
+"Poľná",
+31
+],
+[
+"ZŠ Bystrická",
+33
+],
+[
+"Roveň",
+35
+],
+[
+"Tehelňa",
+36
+],
+[
+"Šoltésovej",
+37
+],
+[
+"Sládkovičova, ZŠ",
+38
+],
+[
+"Karola Sidora",
+40
+],
+[
+"Ema Bohúňa",
+43
+],
+[
+"Jelence",
+44
+],
+[
+"Detský domov",
+null
+],
+[
+"Kalvária",
+null
+],
+[
+"Detský domov",
+null
+],
+[
+"Námestie A. Hlinku",
+46
+],
+[
+"Mestský úrad",
+47
+],
+[
+"Galéria",
+49
+],
+[
+"Gymnázium",
+50
+],
+[
+"Áčko",
+51
+],
+[
+"Klačno",
+53
+],
+[
+"Čutkovská cesta",
+54
+],
+[
+"Pri Váhu",
+57
+],
+[
+"Černová, štadión",
+58
+],
+[
+"ČOV Hrboltová",
+null
+],
+[
+"ČOV Hrboltová",
+null
+]
+],
+"daytype": "Pracovné dni",
+"deps": [
+[
+373,
+"m"
+],
+[
+854,
+"c"
+],
+[
+914,
+"c"
+],
+[
+974,
+"c"
+],
+[
+1327,
+""
+]
+]
+}
+},
+"403": {
+"Bohunka": {
+"url": "/rk/cestovny-poriadok/linka/403/%C5%BDST-Hrboltov%C3%A1/smer-Bohunka/ca71bd7189718182837c847f87837f827c837f82717b71c171897f7b71b67189808384837b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"ČOV Hrboltová",
+1
+],
+[
+"Černová, štadión",
+2
+],
+[
+"Černová",
+4
+],
+[
+"Pri Váhu",
+5
+],
+[
+"Čutkovská cesta",
+7
+],
+[
+"Klačno",
+8
+],
+[
+"Hrabovská cesta",
+15
+],
+[
+"Katolícka univerzita",
+17
+],
+[
+"Scota Viatora",
+19
+],
+[
+"Dončova",
+21
+],
+[
+"Tatranská cesta",
+25
+],
+[
+"Sihoť",
+28
+],
+[
+"Vojenská nemocnica",
+29
+],
+[
+"Poľná",
+30
+],
+[
+"ZŠ Bystrická",
+32
+],
+[
+"Roveň",
+34
+],
+[
+"Tehelňa",
+35
+],
+[
+"Sládkovičova",
+null
+],
+[
+"Šoltésovej",
+null
+],
+[
+"Pod Skalami",
+36
+],
+[
+"Sódovkáreň",
+37
+],
+[
+"Raveň",
+38
+],
+[
+"Pri moste",
+39
+],
+[
+"Do Uhliska",
+40
+],
+[
+"Družstevná",
+41
+],
+[
+"Biely Potok",
+42
+],
+[
+"Na Vlkolínec",
+43
+],
+[
+"ČOV Hrboltová",
+44
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+418,
+"S"
+]
+]
+},
+"Železničná-stanica-Čutkovská-dolina": {
+"url": "/rk/cestovny-poriadok/linka/403/Bohunka/smer-%C5%BDelezni%C4%8Dn%C3%A1-stanica-%C4%8Cutkovsk%C3%A1-dolina/ca71bd7189718182837c847f87837f827c837f82717b71c17189807b71b67189808382827b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Na Vlkolínec",
+1
+],
+[
+"Biely Potok",
+3
+],
+[
+"Družstevná",
+4
+],
+[
+"Do Uhliska",
+5
+],
+[
+"Pri moste",
+8
+],
+[
+"Raveň",
+9
+],
+[
+"Sódovkáreň",
+10
+],
+[
+"Pod Skalami",
+11
+],
+[
+"Tehelňa",
+12
+],
+[
+"Roveň",
+14
+],
+[
+"ZŠ Bystrická",
+15
+],
+[
+"Poľná",
+16
+],
+[
+"Vojenská nemocnica",
+18
+],
+[
+"Sihoť",
+19
+],
+[
+"Dončova",
+23
+],
+[
+"Scota Viatora",
+29
+],
+[
+"Katolícka univerzita",
+31
+],
+[
+"Hrabovská cesta",
+33
+],
+[
+"Klačno",
+35
+],
+[
+"Čutkovská cesta",
+36
+],
+[
+"Pri Váhu",
+null
+],
+[
+"Na Vlkolínec",
+null
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+302,
+"c"
+],
+[
+362,
+"c"
+],
+[
+420,
+"c"
+],
+[
+482,
+"c"
+],
+[
+542,
+"c"
+],
+[
+722,
+"c"
+],
+[
+782,
+"c"
+],
+[
+842,
+"c"
+],
+[
+902,
+"c"
+],
+[
+962,
+"c"
+],
+[
+1022,
+"c"
+],
+[
+1082,
+"Z"
+]
+]
+}
+},
+"404": {
+"Baničné-Bohunka": {
+"url": "/rk/cestovny-poriadok/linka/404/%C5%BDelezni%C4%8Dn%C3%A1-stanica/smer-Bani%C4%8Dn%C3%A9-Bohunka/ca71bd7189718182837c847f87837f837c837f83717b71c171897f7b71b67189808387867b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Riadok",
+3
+],
+[
+"Plavisko",
+5
+],
+[
+"Športová hala",
+6
+],
+[
+"Sládkovičova",
+7
+],
+[
+"Šoltésovej",
+10
+],
+[
+"Pod Skalami",
+10
+],
+[
+"Sódovkáreň",
+11
+],
+[
+"Raveň",
+12
+],
+[
+"Pri moste",
+13
+],
+[
+"Do Uhliska",
+14
+],
+[
+"Družstevná",
+15
+],
+[
+"Na Vlkolínec",
+16
+],
+[
+"Riadok",
+18
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+328,
+"b"
+],
+[
+398,
+"b"
+],
+[
+578,
+""
+],
+[
+638,
+"*"
+],
+[
+758,
+"s"
+],
+[
+818,
+""
+],
+[
+878,
+""
+],
+[
+938,
+"b"
+],
+[
+998,
+""
+],
+[
+1058,
+""
+],
+[
+1238,
+""
+]
+]
+},
+"Železničná-stanica": {
+"url": "/rk/cestovny-poriadok/linka/404/Bohunka/smer-%C5%BDelezni%C4%8Dn%C3%A1-stanica/ca71bd7189718182837c847f87837f837c837f83717b71c17189807b71b67189808382827b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Na Vlkolínec",
+1
+],
+[
+"Družstevná",
+2
+],
+[
+"Do Uhliska",
+4
+],
+[
+"Pri moste",
+6
+],
+[
+"Raveň",
+7
+],
+[
+"Sódovkáreň",
+8
+],
+[
+"Pod Skalami",
+9
+],
+[
+"Šoltésovej",
+10
+],
+[
+"Sládkovičova, ZŠ",
+11
+],
+[
+"Športová hala",
+12
+],
+[
+"Plavisko",
+14
+],
+[
+"Riadok",
+15
+],
+[
+"Na Vlkolínec",
+19
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+663,
+""
+]
+]
+}
+},
+"406": {
+"Železničná-stanica-Mestský-úrad": {
+"url": "/rk/cestovny-poriadok/linka/406/Hrboltov%C3%A1/smer-%C5%BDelezni%C4%8Dn%C3%A1-stanica-Mestsk%C3%BD-%C3%BArad/ca71bd7189718182837c847f87837f857c837f85717b71c171897f7b71b67189808384827b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Mlynská",
+1
+],
+[
+"Potočná",
+4
+],
+[
+"Nová Hrboltová",
+8
+],
+[
+"Jánošík",
+9
+],
+[
+"ŽST Rybárpole",
+11
+],
+[
+"Malé Tatry",
+12
+],
+[
+"Malé domky",
+13
+],
+[
+"Ž. Silbigera",
+14
+],
+[
+"Doprastav",
+15
+],
+[
+"Dončova",
+18
+],
+[
+"Galéria",
+22
+],
+[
+"Mlynská",
+24
+]
+],
+"daytype": "Pracovné dni",
+"deps": [
+[
+367,
+"m"
+],
+[
+547,
+"m"
+],
+[
+727,
+"m"
+],
+[
+847,
+"m"
+],
+[
+967,
+"m"
+],
+[
+1027,
+"m"
+],
+[
+1087,
+"m"
+],
+[
+1207,
+""
+],
+[
+1267,
+""
+]
+]
+},
+"Hrboltová": {
+"url": "/rk/cestovny-poriadok/linka/406/Mestsk%C3%BD-%C3%BArad/smer-Hrboltov%C3%A1/ca71bd7189718182837c847f87837f857c837f85717b71c17189807b71b67189808385837b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Galéria",
+3
+],
+[
+"Dončova",
+4
+],
+[
+"Doprastav",
+8
+],
+[
+"Ž. Silbigera",
+12
+],
+[
+"Malé domky",
+13
+],
+[
+"Malé Tatry",
+14
+],
+[
+"Jánošík",
+15
+],
+[
+"Nová Hrboltová",
+18
+],
+[
+"Potočná",
+22
+],
+[
+"Mlynská",
+23
+],
+[
+"Galéria",
+24
+]
+],
+"daytype": "Pracovné dni",
+"deps": [
+[
+572,
+"Z"
+],
+[
+632,
+""
+],
+[
+752,
+""
+],
+[
+872,
+""
+],
+[
+992,
+""
+],
+[
+1052,
+""
+],
+[
+1127,
+""
+]
+]
+}
+},
+"407": {
+"Kalvária-ZŠ-Zarevúca": {
+"url": "/rk/cestovny-poriadok/linka/407/Hrboltov%C3%A1/smer-Kalv%C3%A1ria-Z%C5%A0-Zarev%C3%BAca/ca71bd7189718182837c847f87837f867c837f86717b71c171897f7b71b67189808384827b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Mlynská",
+1
+],
+[
+"Potočná",
+5
+],
+[
+"Nová Hrboltová",
+9
+],
+[
+"Jánošík",
+10
+],
+[
+"ŽST Rybárpole",
+13
+],
+[
+"Katolícka univerzita",
+18
+],
+[
+"K Satelitom",
+19
+],
+[
+"Gymnázium",
+20
+],
+[
+"Galéria",
+22
+],
+[
+"Mestský úrad",
+25
+],
+[
+"Námestie A. Hlinku",
+27
+],
+[
+"Detský domov",
+24
+],
+[
+"Detský domov 2",
+25
+],
+[
+"Detský domov",
+21
+],
+[
+"Riadok",
+30
+],
+[
+"Mlynská",
+31
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+304,
+""
+],
+[
+420,
+"z"
+],
+[
+484,
+""
+],
+[
+664,
+""
+],
+[
+784,
+"D"
+],
+[
+904,
+""
+]
+]
+},
+"Hrboltová": {
+"url": "/rk/cestovny-poriadok/linka/407/Z%C5%A0-Zarev%C3%BAca/smer-Hrboltov%C3%A1/ca71bd7189718182837c847f87837f867c837f86717b71c17189807b71b67189828588867b71be71897f7b71c971897f7b71b371897171cc",
+"profile": [
+[
+"Detský domov",
+4
+],
+[
+"Detský domov 2",
+5
+],
+[
+"Detský domov",
+null
+],
+[
+"Námestie A. Hlinku",
+3
+],
+[
+"Galéria",
+5
+],
+[
+"Gymnázium",
+11
+],
+[
+"Katolícka univerzita",
+13
+],
+[
+"Jánošík",
+15
+],
+[
+"Nová Hrboltová",
+18
+],
+[
+"Potočná",
+22
+],
+[
+"Mlynská",
+23
+],
+[
+"Detský domov",
+24
+]
+],
+"daytype": "Pracovné dni, školský rok",
+"deps": [
+[
+452,
+"N"
+],
+[
+824,
+"D"
+]
+]
+}
+}
+}
